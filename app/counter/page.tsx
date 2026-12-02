@@ -10,9 +10,7 @@ export default function Page() {
 
       <MagiaDoJSX />
 
-      <Link href="/counter">
-        Counter
-      </Link>
+         
     </div>
   );
 }

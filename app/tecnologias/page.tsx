@@ -1,6 +1,7 @@
 
 import Image from "next/image";
 import tecnologias from "@/app/data/tecnologias.json";
+import ContadorPersonalizado from "@/components/contadorLikes/contadorLikes";
 
 export default function Tecnologias() {
   return (
@@ -36,6 +37,7 @@ export default function Tecnologias() {
               {"★".repeat(tecnologia.rating)}
               {"☆".repeat(5 - tecnologia.rating)}
             </p>
+            <ContadorPersonalizado title={tecnologia.title} />
 
           </div>
         ))}
